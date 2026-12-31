@@ -1,0 +1,20 @@
+{
+  "name": "溪桥镇 · 启程日与回铃林",
+  "short_name": "溪桥镇",
+  "lang": "zh-CN",
+  "id": "./",
+  "scope": "./",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "landscape",
+  "theme_color": "#183b48",
+  "background_color": "#101d26",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "256x256",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
